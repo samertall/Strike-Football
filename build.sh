@@ -13,7 +13,8 @@ assert html.count(marker) == 1, "Main menu template changed"
 credit = '''<div class="host-credit" aria-label="Web edition credits">
         <small>HOSTED &amp; DESIGNED BY</small>
         <a href="https://samertall.com/" target="_blank" rel="noopener noreferrer">Samer Tallauze<span>samertall.com</span></a>
-      </div>'''
+      </div>
+      <a class="strike-help" href="https://football.samertall.com/how-to/" target="_blank" rel="noopener">How to play ↗</a>'''
 html = html.replace(marker, marker + "\n      " + credit, 1)
 css = '''<style>
 body[data-screen="home"] .host-credit{display:flex;flex-direction:column;align-items:flex-start;gap:.32em;padding:.45em .8em;border-left:2px solid #fa3d25;color:#fff;background:#07121970;text-shadow:0 2px 8px #0006;line-height:1.15}
@@ -22,9 +23,16 @@ body[data-screen="home"] .host-credit{display:flex;flex-direction:column;align-i
 .host-credit a span{display:block;font-size:.78em;font-weight:600;letter-spacing:.03em;color:#dfe6eb;margin-top:.26em}
 .host-credit a:hover,.host-credit a:focus-visible{color:#ff745f;outline-offset:3px}
 @media(pointer:coarse),(max-width:980px){body[data-screen="home"] .host-credit{margin-right:auto}}
+.strike-help{color:white;font-weight:700;pointer-events:auto;padding:.7em;border:1px solid #ffffff66;border-radius:.4em;background:#07121980;white-space:nowrap}
 </style>'''
 assert html.count("</head>") == 1, "HTML head changed"
 html = html.replace("</head>", css + "\n</head>", 1)
 html = html.replace("## Production credits\n", "## Production credits\n\n- Web edition hosted and designed by Samer Tallauze — https://samertall.com/\n- Original STRIKE Football game by Atlas — https://atlasscales.app/strike\n", 1)
+import re
+guide = Path("how-to.html").read_text(encoding="utf-8")
+cover = re.search(r'#cover \.art\{background:url\((data:image/webp;base64,[a-zA-Z0-9+/=]+)\)',html)[1]
+dest = Path("public/how-to")
+dest.mkdir(exist_ok=True)
+(dest/"index.html").write_text(guide.replace("COVER_URI",cover), encoding="utf-8")
 p.write_text(html, encoding="utf-8")
 PY
