@@ -10,8 +10,8 @@ p = Path("public/index.html")
 html = p.read_text(encoding="utf-8")
 marker = '    <footer class="foot">${this.navigation(!1)}'
 assert html.count(marker) == 1, "Main menu template changed"
-credit = '''<div class="host-credit" aria-label="Website credits">
-        <small>HOSTED BY</small>
+credit = '''<div class="host-credit" aria-label="Web edition credits">
+        <small>HOSTED &amp; DESIGNED BY</small>
         <a href="https://samertall.com/" target="_blank" rel="noopener noreferrer">Samer Tallauze<span>samertall.com</span></a>
       </div>'''
 html = html.replace(marker, marker + "\n      " + credit, 1)
@@ -25,6 +25,6 @@ body[data-screen="home"] .host-credit{display:flex;flex-direction:column;align-i
 </style>'''
 assert html.count("</head>") == 1, "HTML head changed"
 html = html.replace("</head>", css + "\n</head>", 1)
-html = html.replace("## Production credits\n", "## Production credits\n\n- Hosted by Samer Tallauze — https://samertall.com/\n", 1)
+html = html.replace("## Production credits\n", "## Production credits\n\n- Web edition hosted and designed by Samer Tallauze — https://samertall.com/\n- Original STRIKE Football game by Atlas — https://atlasscales.app/strike\n", 1)
 p.write_text(html, encoding="utf-8")
 PY
