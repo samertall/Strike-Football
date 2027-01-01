@@ -4,5 +4,4 @@ services:
     runtime: static
     buildCommand: bash build.sh
     staticPublishPath: ./public
-    domains:
-      - football.samertall.com
+    # Cloudflare Worker strike-football-origin serves football.samertall.com.
