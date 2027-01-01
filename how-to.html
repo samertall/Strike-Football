@@ -5,52 +5,62 @@
 <meta name="description" content="Take your first shot in STRIKE Football. Learn the controls, practice a counterattack, and download the offline game and design prompts.">
 <meta name="author" content="Samer Tallauze">
 <link rel="canonical" href="https://football.samertall.com/how-to/">
-<meta name="theme-color" content="#081319">
-<style>
-*{box-sizing:border-box}body{margin:0;background:#f7f6f2;color:#0b1b21;font:16px/1.55 Arial,sans-serif}header,main,footer{width:min(1120px,92%);margin:auto}a{color:inherit}header,nav,.actions,footer,.line{display:flex;align-items:center;justify-content:space-between;gap:20px}header{min-height:80px}nav{font-size:14px;font-weight:700}nav a,header a,.btn{text-decoration:none}nav a:hover,footer a:hover{color:#ba2917}.brand{display:flex;align-items:center;gap:10px;font-weight:800;letter-spacing:-.04em;font-size:19px}.brand b{background:#101e23;color:white;border-radius:50%;width:37px;height:37px;display:grid;place-items:center;font:italic 900 16px Arial}
-.hero{--cover:url('COVER_URI');background:linear-gradient(90deg,#020e16ef,transparent 78%),var(--cover) center/cover #07141d;color:#fff;border-radius:22px;min-height:clamp(440px,46vw,570px);display:flex;align-items:center;padding:6%}.hero p{max-width:380px;color:#f0f3f3;font-size:18px}.tag{font-size:11px;letter-spacing:.18em;font-weight:bold;text-transform:uppercase}.hero .tag{border-left:3px solid #ff442c;padding-left:12px}
-h1,h2,h3,p{margin:0}h1{font:italic 1000 clamp(66px,10vw,133px)/.86 Arial;letter-spacing:-.085em;margin:28px 0}h1 span{display:block;font:italic 400 .66em/1 Georgia;letter-spacing:-.066em}h2{font:700 clamp(34px,4.3vw,58px)/1.08 Arial;letter-spacing:-.062em;margin:0 0 20px}h2 i{font-family:Georgia;font-weight:400}h3{font-size:20px;letter-spacing:-.035em}.actions{justify-content:start;gap:12px;flex-wrap:wrap;margin-top:27px}button,.btn{font:700 14px Arial;min-height:46px;display:inline-flex;align-items:center;justify-content:center;gap:10px;border:1px solid #bbc3c5;border-radius:9px;padding:0 18px;cursor:pointer;background:transparent;color:inherit}.btn{background:#0b1b21;border-color:transparent;color:white}.hero .btn{background:#e3331f}.hero button{background:#03141b80;border-color:#ffffff80}button:hover,.btn:hover{box-shadow:0 0 0 2px #e54834}a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid #e94d29;outline-offset:4px}
-section{padding:68px 0;border-bottom:1px solid #cdd1cb}.split{display:grid;grid-template-columns:1fr 1.06fr;gap:7%}p{color:#425259;max-width:64ch}ol{padding-left:1.25em;margin:0}li{padding-left:5px;margin:0 0 14px}li::marker{font-weight:bold;color:#bc311c}.keys{display:grid;grid-template-columns:1fr 1fr;gap:4px 16px;margin:12px 0 16px}.keys div{display:flex;align-items:center;gap:10px;padding:12px 0;border-bottom:1px solid #dce0dc;font-size:14px}kbd{font:700 13px monospace;background:white;border:1px solid #c3cac9;border-bottom-width:3px;border-radius:6px;min-width:37px;text-align:center;padding:6px}.hint{font-size:14px}.line{flex-wrap:wrap;margin-bottom:24px}.line h2{margin:0}details{border-top:1px solid #cdd1cb}summary{cursor:pointer;list-style:none;padding:20px 0;font-size:19px;font-weight:bold;letter-spacing:-.025em}summary::-webkit-details-marker{display:none}summary:after{content:"+";float:right;font-size:24px;line-height:1}details[open] summary:after{content:"−"}details p{max-width:80ch;margin-bottom:18px}details button{margin-bottom:22px;min-height:40px}#downloads{border:0}.downloads{display:grid;grid-template-columns:1fr 1fr;gap:16px}.downloads a,.downloads button{display:flex;align-items:center;justify-content:space-between;text-align:left;background:#fff;color:#0b1b21;border:1px solid #d4d9d6;border-radius:14px;padding:24px;text-decoration:none;font:bold 19px Arial;letter-spacing:-.04em}.downloads small{display:block;font:14px Arial;color:#51616a;margin-top:8px;letter-spacing:0}.downloads a:hover{border-color:#e3331f}footer{padding:26px 0 44px;border-top:1px solid #cdd1cb;font-size:14px;flex-wrap:wrap}#status:not(:empty){position:fixed;bottom:24px;left:50%;transform:translateX(-50%);background:#081a20;color:white;padding:12px 20px;border-radius:10px;z-index:3}
-
-:root{--ink:#101d23;--red:#c4341e;--line:#d7dad6}
-body{background:#faf9f6}header,main,footer{width:min(1100px,90%)}header{border-bottom:1px solid var(--line)}.brand b{background:#112128;color:#fff}
-.intro{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:40px 0 26px}
-h1{font:800 clamp(44px,6.4vw,88px)/1.05 Arial;letter-spacing:-.08em;margin:0 0 10px}
-h1 i{font:italic 400 1.05em Georgia;letter-spacing:-.08em}
-.intro .actions{margin:0}.btn,button{border-radius:30px}.btn{background:#122229}.btn svg{width:14px;fill:currentColor}.intro p{font-size:17px}.film{display:grid;grid-template-columns:3fr 1fr;background:#0c181e;color:white;border-radius:20px;overflow:hidden}
-.screen{position:relative;min-width:0;align-self:center;background:#040c12}video{width:100%;aspect-ratio:16/9;display:block;background:#040c12;object-fit:contain}
-#launch{position:absolute;inset:0;width:100%;height:100%;display:flex;align-items:flex-end;justify-content:flex-start;padding:5%;border:0;border-radius:0;background:linear-gradient(0deg,#020b12d9,transparent 54%);gap:15px;text-align:left;font-size:20px}
-#launch[hidden]{display:none}#launch:focus-visible{outline-offset:-6px}#launch svg{background:#fff;color:#101d23;width:58px;height:58px;border-radius:50%;padding:18px}#launch:hover svg{background:#ff553b;color:white}
-#launch small{display:block;font:500 13px Arial;color:#e6e6e6;margin-top:5px}
-aside{display:flex;flex-direction:column;padding:clamp(14px,2.2vw,32px);justify-content:center}
-aside h3{letter-spacing:.13em;text-transform:uppercase;font-size:11px;color:#abc1c9;margin-bottom:12px}
-.chapter{justify-content:flex-start;border:0;border-top:1px solid #ffffff20;border-radius:0;padding:0;gap:15px;min-height:clamp(48px,5.1vw,70px);text-align:left}
-.chapter time{font:600 13px monospace;color:#a5bac3}.chapter:hover,.chapter[aria-current=true],.chapter[aria-current=true] time{box-shadow:none;color:#ff8069}
-#failure{color:#9c2718;padding-top:10px}.split{align-items:center}.split>div+div{padding:24px;background:#eeefeb;border-radius:16px}
-section{padding:58px 0}h2{font-size:clamp(34px,4.2vw,52px)}.line{margin-bottom:12px}
-details{border:1px solid var(--line);border-radius:13px;background:white;margin:10px 0}
-summary{padding:18px 22px;font-size:18px;list-style:none}summary::marker{content:""}summary:after{line-height:.85;color:var(--red)}
-details[open]{border-color:#a2abaa}details p{white-space:pre-wrap;color:#263a43;line-height:1.65;margin:0 0 16px}
-.prompt{padding:0 22px}.copy{margin-bottom:20px}
-.lead{margin:0 0 24px}.downloads{gap:14px}.downloads button,.downloads a{font-size:17px}.downloads small{font-size:13px}
-#status{pointer-events:none}footer{gap:12px}
-@media(max-width:900px){.film{grid-template-columns:1fr}.intro{display:block}.intro .actions{margin-top:18px}aside{display:grid;grid-template-columns:repeat(3,1fr);gap:0 10px;padding:12px 20px}aside h3{display:none}.chapter{gap:9px;border:0}.split{grid-template-columns:1fr;gap:28px}}
-@media(max-width:660px){header{flex-wrap:wrap;gap:12px;padding:15px 0}nav{width:100%;font-size:13px;gap:6px}.intro{padding:28px 0 20px}.intro p{font-size:15px}h1{font-size:12vw}.hero{display:none}.film{border-radius:14px}.actions{gap:8px}.actions>*{font-size:13px;padding:0 14px}#launch{font-size:16px;gap:11px}#launch svg{width:44px;height:44px;padding:13px}aside{grid-template-columns:1fr 1fr;padding:8px 14px}.chapter{font-size:12px;gap:7px;min-height:44px}.chapter time{font-size:12px}.downloads{grid-template-columns:1fr}section{padding:36px 0}.split>div+div{padding:15px}.keys{gap:0 6px}.keys div{font-size:12px;gap:5px}kbd{font-size:11px;min-width:28px;padding:5px}summary{font-size:16px;padding:16px}.prompt{padding:0 16px;font-size:15px}.line{gap:12px}footer{font-size:13px}}
-@media(max-width:370px){.actions>*{padding:0 10px;font-size:12px}aside{padding:8px}.chapter{gap:4px;font-size:11px}}
+<meta name="theme-color" content="#f5f6f7">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2048%2054%22%3E%3Cpath%20fill%3D%22%23ff5332%22%20d%3D%22M24%201%2047%208%2044%2030Q41%2043%2024%2053%207%2043%204%2030L1%208Z%22/%3E%3Cpath%20fill%3D%22%23101c27%22%20d%3D%22M17%2012H40L33%2019H21L18%2022H36L19%2042H12L24%2029H8Z%22/%3E%3C/svg%3E">
+<script>
+const deviceTheme=matchMedia('(prefers-color-scheme: dark)');
+let pref;
+try{pref=localStorage.getItem('strike-guide-theme')}catch{}
+function theme(value){
+ const dark=value==='dark';
+ document.documentElement.dataset.theme=value;
+ document.querySelector('[name=theme-color]').content=dark?'#0c1219':'#f5f6f7';
+ const toggle=document.getElementById('mode');
+ if(toggle){toggle.title='Switch to '+(dark?'light':'dark')+' mode';toggle.setAttribute('aria-label',toggle.title)}
+}
+function apply(){theme(pref||(deviceTheme.matches?'dark':'light'))}
+apply()
+</script>
+<style>:root{color-scheme:light;--bg:#f5f6f7;--ink:#101c27;--muted:#506071;--panel:#fff;--line:#dce1e6;--accent:#c43518;--tint:#fff0eb;--hot:#ff5332;--offset:95px}
+:root[data-theme=dark]{color-scheme:dark;--bg:#0c1219;--ink:#f3f6f8;--muted:#acbac9;--panel:#151e28;--line:#2d3947;--accent:#ff8569;--tint:#382323}
+*{box-sizing:border-box}html{scroll-padding-top:var(--offset)}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 system-ui,sans-serif}header{background:var(--panel);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:8}
+.bar,main,footer{width:min(1140px,92%);margin:auto}
+.bar,nav,.brand,.actions,.line,footer,.tools{display:flex;align-items:center;gap:14px}.bar,.line,footer{justify-content:space-between}.bar{height:80px}.brand{gap:10px}.brand svg{width:44px}.brand b{font:italic 1000 26px/.95 Arial,sans-serif;letter-spacing:-.065em}.brand small{display:block;letter-spacing:.12em;color:var(--muted);font:700 9px/1.2 system-ui;margin-top:5px;text-transform:uppercase}a{text-decoration:none;color:inherit}nav{gap:clamp(18px,3vw,44px);height:100%}nav a{display:grid;align-items:center;height:100%;font-size:14px;font-weight:650;color:var(--muted);position:relative}nav a[aria-current],nav a:hover,footer a:hover{color:var(--accent)}nav a[aria-current]:after{content:'';position:absolute;bottom:0;height:3px;inset-inline:0;background:var(--hot)}
+button,.btn{color:inherit;background:var(--panel);font:700 14px system-ui;border:1px solid var(--line);border-radius:12px;display:inline-flex;align-items:center;justify-content:center;gap:9px;min-height:46px;padding:0 18px;cursor:pointer}
+button:hover,.btn:hover,details:hover,.downloads a:hover{border-color:var(--accent)}.btn{background:var(--hot);color:#130e0b;border-color:transparent}.btn:hover{background:#ff7352}.btn svg{width:14px;fill:currentColor}#mode{padding:0;width:46px;border-radius:50%}#mode svg{width:21px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round}[data-theme=dark] .moon,[data-theme=light] .sun,[hidden]{display:none!important}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.film{border-radius:24px;overflow:hidden;margin:30px 0 0;background:var(--panel);box-shadow:0 10px 36px #0001;border:1px solid var(--line)}.screen{position:relative;background:#04111a;color:white}
+video{display:block;width:100%;aspect-ratio:16/9;object-fit:contain}.screen:has(#launch:not([hidden])) video{aspect-ratio:2.22;object-fit:cover;object-position:50% 28%}
+#launch{position:absolute;inset:0;padding:5%;display:flex;flex-direction:column;align-items:start;justify-content:center;background:linear-gradient(90deg,#030e18ec,transparent 77%),linear-gradient(0deg,#06122166,transparent 46%)}
+h1,h2,h3,p{margin:0}.eyebrow{font-size:12px;letter-spacing:.17em;font-weight:750;text-transform:uppercase;display:flex;align-items:center;gap:10px}.eyebrow:before{content:'';background:var(--hot);width:32px;height:3px;transform:skew(-25deg)}
+h1{font:italic 1000 clamp(55px,8vw,102px)/.9 Arial,sans-serif;letter-spacing:-.073em;margin:24px 0 30px;text-transform:uppercase}h1 i{display:block;font-size:.73em;color:#ff6444;letter-spacing:-.065em;margin-top:.06em}
+#watch{color:#0b1923;background:white;border:0;border-radius:99px;padding:0 19px 0 7px;min-height:54px}#watch svg{width:40px;background:#101d28;fill:white;border-radius:50%;padding:12px}#watch:hover svg{background:#bf331a}#watch span{border-left:1px solid #c9d2d8;padding-left:12px;margin-left:4px;font-weight:500}
+aside{display:grid;grid-template-columns:repeat(5,1fr);padding:12px;gap:5px}.chapter{border:0;border-radius:10px;background:transparent;flex-direction:column;align-items:start;gap:3px;min-height:76px;padding:10px 18px;position:relative;text-align:left}
+time{color:var(--muted);font:600 12px ui-monospace,monospace}.chapter:hover,.chapter[aria-current=true]{background:var(--tint);color:var(--accent)}.chapter[aria-current=true] time{color:inherit}.chapter[aria-current=true]:after{content:'';position:absolute;right:14px;top:16px;border-left:7px solid currentColor;border-block:5px solid transparent}
+section{padding:64px 0;border-bottom:1px solid var(--line)}.split{display:grid;grid-template-columns:1fr 1.1fr;gap:6%;align-items:center}.split>div+div,details,.downloads>*{border:1px solid var(--line);background:var(--panel);border-radius:18px}.split>div+div{padding:26px}
+h2{font-size:clamp(34px,4.3vw,54px);letter-spacing:-.06em;line-height:1.08}h2 i{font:italic 1.04em Georgia,serif}h3{font-size:21px;letter-spacing:-.04em}
+p,li{color:var(--muted)}strong{color:var(--ink)}ol{padding:0;list-style:none;counter-reset:step;margin:24px 0}li{position:relative;counter-increment:step;padding-left:44px;margin:18px 0}li:before{content:counter(step);position:absolute;left:0;top:0;display:grid;place-items:center;width:30px;height:30px;border-radius:50%;background:var(--ink);color:var(--bg);font-weight:bold;font-size:14px}
+.keys{display:grid;grid-template-columns:1fr 1fr;gap:0 16px;margin:12px 0 18px}.keys div{display:flex;align-items:center;gap:10px;padding:10px 0;border-bottom:1px solid var(--line);font-size:14px}kbd{font:700 13px monospace;background:var(--bg);border:1px solid var(--line);border-bottom-width:3px;border-radius:7px;min-width:38px;text-align:center;padding:6px}.hint{font-size:14px}
+.line,.actions,footer{flex-wrap:wrap}.lead{max-width:64ch;margin:16px 0 28px}details{margin-top:10px}summary{cursor:pointer;list-style:none;padding:20px 24px;font-size:18px;font-weight:700;letter-spacing:-.025em;display:flex;align-items:center;justify-content:space-between;gap:10px}summary::-webkit-details-marker{display:none}summary:after{content:"+";font:24px Arial;color:var(--accent)}details[open] summary:after{content:"−"}.prompt{padding:0 24px 24px}.prompt p{white-space:pre-wrap;max-width:82ch;line-height:1.7;margin-bottom:20px}.copy{background:var(--bg)}.downloads{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:24px}.downloads>*{display:flex;justify-content:space-between;padding:24px;text-align:left;align-items:center;font-size:18px;font-weight:700}.downloads small{display:block;font:14px system-ui;margin-top:6px;color:var(--muted)}footer{padding:28px 0 40px;font-size:14px;color:var(--muted)}footer a{font-weight:700}#status:not(:empty){position:fixed;bottom:24px;left:50%;transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:12px 18px;border-radius:10px;pointer-events:none;z-index:10;white-space:nowrap}
+@media(max-width:960px){.split{grid-template-columns:1fr;gap:30px}.bar{height:auto;flex-wrap:wrap;padding-top:12px;gap:6px}nav{order:3;width:100%;height:45px;justify-content:space-between;gap:6px}:root{--offset:126px}.chapter{padding:10px;font-size:13px}.screen:has(#launch:not([hidden])) video{aspect-ratio:1.85}}
+@media(max-width:680px){.brand svg{width:35px}.brand{gap:6px}.brand b{font-size:21px}.brand small{font-size:8px}.tools{gap:8px}.tools .btn{font-size:13px;padding:0 12px;min-height:42px}#mode{width:42px;min-height:42px}nav a{font-size:13px}.film{margin-top:16px;border-radius:18px}.screen:has(#launch:not([hidden])) video{aspect-ratio:1.03;object-position:68% center}#launch{justify-content:end;padding:6%;background:linear-gradient(0deg,#020b16ea,transparent 90%),linear-gradient(90deg,#03112050,transparent)}.eyebrow{font-size:10px}h1{font-size:clamp(51px,14vw,76px);margin:16px 0 20px}#watch{min-height:46px;font-size:13px}#watch svg{width:33px;padding:10px}aside{grid-template-columns:repeat(2,1fr);gap:3px;padding:8px}.chapter{flex-direction:row;align-items:center;justify-content:start;min-height:44px;gap:8px;font-size:12px;padding:6px}.chapter[aria-current=true]:after{display:none}time{font-size:11px}section{padding:40px 0}.split>div+div,.downloads>*{padding:16px}.keys{gap:0 9px}.keys div{font-size:12px;gap:6px}kbd{font-size:11px;padding:5px;min-width:27px}.actions{gap:8px}.actions>*{font-size:13px;padding:0 11px}.downloads{grid-template-columns:1fr}summary{padding:16px;font-size:16px}.prompt{padding:0 16px 18px}.prompt p{font-size:15px}}
+@media(max-width:365px){nav a{font-size:11px}.tools .btn svg{display:none}.chapter{font-size:11px;gap:4px}.brand small{letter-spacing:.04em}.actions>*{font-size:12px}}
 </style></head>
-<body><header><a class="brand" href="https://samertall.com/"><b>ST</b>Samer Tallauze</a><nav><a href="#play">How to play</a><a href="#prompts">Prompts</a><a href="#downloads">Downloads</a></nav></header>
-
-<main><div class="intro"><div><h1>Strike <i>Football</i></h1><p>Play a quick 11-a-side match or lead a club through the season.</p></div>
-<div class="actions"><a class="btn" href="/"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 2L18 10 4 18Z"/></svg>Play now</a><button id="first">Copy original prompt</button></div></div>
-<div class="film" id="highlights"><div class="screen">
+<body><header><div class="bar">
+<a class="brand" href="#highlights" aria-label="Strike Football by Samer Tallauze"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 54"><path fill="#ff5332" d="M24 1 47 8 44 30Q41 43 24 53 7 43 4 30L1 8Z"/><path fill="#101c27" d="M17 12H40L33 19H21L18 22H36L19 42H12L24 29H8Z"/></svg><span><b>STRIKE</b><small>by Samer Tallauze</small></span></a>
+<nav aria-label="Guide"><a href="#highlights">Highlights</a><a href="#play">How to play</a><a href="#prompts">Prompts</a><a href="#downloads">Downloads</a></nav>
+<div class="tools"><button id="mode" aria-label="Change theme"><svg class="moon" viewBox="0 0 24 24"><path d="M20.8 14A9 9 0 0 1 10 3.2 9 9 0 1 0 20.8 14Z"/></svg><svg class="sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg></button>
+<a class="btn" href="/"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 2L18 10 4 18Z"/></svg>Play now</a></div></div></header>
+<main><div class="film" id="highlights"><div class="screen">
 <video id="match" aria-label="Strike Football match highlights" playsinline preload="none" poster="COVER_URI" src="https://atlasscales.app/api/strike/match.mp4"></video>
-<button id="launch" aria-label="Play match highlights"><svg viewBox="0 0 20 20" aria-hidden="true"><path fill="currentColor" d="M4 2L18 10 4 18Z"/></svg><span>Match highlights<small>Northport vs Cobalt · 1:55</small></span></button></div>
-<aside aria-label="Video chapters"><h3>Key moments</h3><button class="chapter" data-sec="0"><time>0:00</time>Kickoff</button><button class="chapter" data-sec="23"><time>0:23</time>Diving save</button><button class="chapter" data-sec="37"><time>0:37</time>Counterattack</button><button class="chapter" data-sec="73"><time>1:13</time>Off the post</button><button class="chapter" data-sec="94"><time>1:34</time>Final cross</button></aside></div>
+
+<div id="launch"><div class="eyebrow">Northport vs Cobalt</div><h1>Strike <i>Football</i></h1><button id="watch"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 2L18 10 4 18Z"/></svg>Play highlights <span>1:55</span></button></div></div>
+<aside aria-label="Video chapters"><button class="chapter" data-sec="0"><time>0:00</time>Kickoff</button><button class="chapter" data-sec="23"><time>0:23</time>Diving save</button><button class="chapter" data-sec="37"><time>0:37</time>Counterattack</button><button class="chapter" data-sec="73"><time>1:13</time>Off the post</button><button class="chapter" data-sec="94"><time>1:34</time>Final cross</button></aside></div>
 <p role="alert" id="failure" hidden>Playback was interrupted. <button id="retry">Retry video</button></p>
 <section class="split" id="play"><div><h2>Your first <i>match</i></h2><ol><li>Choose <strong>Kick Off</strong>. Take Northport at home against Cobalt and select The Dry Dock at sunset.</li><li>Select <strong>Play Match</strong>. Press Enter to skip the introduction, then J to pass from the center circle.</li><li>Find a teammate running into space. Aim ahead of them and press L. When you reach the box, hold K to build power and release to shoot.</li></ol><div class="actions"><a class="btn" href="https://football.samertall.com/">Start a match</a><button id="share">Copy game link</button></div></div>
 <div><h3>Keyboard controls</h3><div class="keys"><div><kbd>WASD</kbd>Move &amp; aim</div><div><kbd>Shift</kbd>Sprint</div><div><kbd>J</kbd>Pass / press</div><div><kbd>K</kbd>Shoot / slide</div><div><kbd>L</kbd>Through ball</div><div><kbd>I</kbd>Cross</div><div><kbd>Q</kbd>Switch player</div><div><kbd>R</kbd>Replay</div><div><kbd>H</kbd>All controls</div><div><kbd>Enter</kbd>Skip intro</div></div><p class="hint">On a phone, rotate to landscape for touch controls. You can also use a gamepad. Use a browser with WebGL 2 and allow a moment for the first load.</p></div></section>
 
-<section id="prompts"><div class="line"><h2>The original <i>prompts</i></h2><button class="save">Download all 9 prompts ↓</button></div>
+<section id="prompts"><div class="line"><h2>The original <i>prompts</i></h2><div class="actions"><button id="first">Copy original prompt</button><button class="save">Download all 9 ↓</button></div></div>
 <p class="lead">These four requests shaped the game and its highlights reel. Open a prompt to read or copy it in full.</p><details open><summary>Build the game</summary><div class="prompt"><p>I want you to build a football game at the level of the most recent FC 27 game. It should be utterly perfect, visually beautiful, with every single thing done at AAA quality—from textures to physics to anything you could think of.
 
 Fan out sub-agents and have sub-agents tackle each one individually so that the game is utterly perfect. You should /loop on each item and have a separate sub-agent check it visually to ensure it looks triple A. That separate sub-agent should be a really harsh critic, and if it doesn&#x27;t look triple A, it should keep going.
@@ -65,6 +75,17 @@ ur gonna keep going till u hit the goal of my OG prompt</p><button class="copy">
 <footer><span>Guide and web edition by <strong>Samer Tallauze</strong></span><a href="https://samertall.com/">samertall.com ↗</a></footer><div role="status" id="status"></div>
 <script>
 const $=s=>document.querySelector(s),video=$('#match'),launch=$('#launch'),chapters=[...document.querySelectorAll('.chapter')];
+apply();
+$('#mode').onclick=()=>{pref=document.documentElement.dataset.theme==='dark'?'light':'dark';apply();try{localStorage.setItem('strike-guide-theme',pref)}catch{}};
+deviceTheme.addEventListener?.('change',apply);
+const tabs=[...document.querySelectorAll('nav a')];
+function track(){
+ let current=tabs[0];
+ for(const tab of tabs)if($(tab.hash).getBoundingClientRect().top<=document.querySelector('header').offsetHeight+36)current=tab;
+ if(innerHeight+scrollY>=document.documentElement.scrollHeight-3)current=tabs.at(-1);
+ for(const tab of tabs)if(tab===current)tab.setAttribute("aria-current","location");else tab.removeAttribute("aria-current");
+}
+addEventListener("scroll",track,{passive:true});addEventListener("resize",track);track();
 const cues=[[0.59, 1.967, "Off we go, then."], [8.185, 9.247, "It's opening up."], [11.745, 13.517, "And it's there!"], [21.835, 23.022, "Oh, denied!"], [29.656, 30.868, "Towards the middle."], [31.784, 33.681, "And they're level!"], [40.56, 42.042, "Forward on the counter."], [45.082, 47.614, "Oh, that is a goal to savour!"], [58.641, 60.548, "Oh, they've scored!"], [64.689, 65.986, "In comes the cross."], [67.015, 69.882, "In it goes! Beautifully done!"], [79.514, 80.826, "Off the woodwork!"], [85.359, 86.731, "That's nicely weighted."], [89.711, 92.633, "They've pulled it back! We're level!"], [100.209, 101.259, "Ball in."], [103.015, 106.027, "Goal! Listen to the noise!"], [111.791, 114.003, "Is that the goal that wins it?"]];
 if(window.VTTCue){const captions=video.addTextTrack('captions','English','en');captions.mode='hidden';for(const [a,b,c] of cues)captions.addCue(new VTTCue(a,b,c))}
 let target=0;
@@ -74,7 +95,7 @@ function playAt(sec){
  video.currentTime=sec;
  video.play().catch(e=>{if(e.name!=='AbortError')$('#failure').hidden=false});
 }
-launch.onclick=()=>playAt(0);
+$('#watch').onclick=()=>playAt(0);
 $('#retry').onclick=()=>playAt(target);
 video.onplay=()=>{launch.hidden=true;$('#failure').hidden=true};
 video.onerror=()=>$('#failure').hidden=false;
